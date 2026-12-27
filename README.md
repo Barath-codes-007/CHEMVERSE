@@ -2,6 +2,7 @@
 
 **The Complete 3D Virtual Chemistry Universe** — an interactive, scientifically grounded 3D virtual chemistry laboratory and simulation platform built for real-time exploration of elements, quantum orbitals, molecular structures, chemical reactions, analytical instruments, electrochemistry, and crystallography.
 
+**Live Demo:** [https://barath-codes-007.github.io/CHEMVERSE/](https://barath-codes-007.github.io/CHEMVERSE/) *(auto-deployed via GitHub Pages)*  
 **Repository:** [https://github.com/Barath-codes-007/CHEMVERSE](https://github.com/Barath-codes-007/CHEMVERSE)  
 **Author:** Barath  
 **License:** [MIT](LICENSE)
