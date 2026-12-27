@@ -1,0 +1,37 @@
+{
+  "name": "chemverse",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CHEMVERSE — The Complete 3D Virtual Chemistry Universe. Interactive scientific simulation platform built with React, TypeScript, Three.js, React Three Fiber, and Sculta CAD assets.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:backend": "pytest backend/test_backend.py"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.7",
+    "@react-three/fiber": "^9.1.2",
+    "lucide-react": "^0.487.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.3",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.6",
+    "vitest": "^3.1.1"
+  }
+}
